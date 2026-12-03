@@ -290,6 +290,42 @@ a:focus-visible {
   margin: 0.45rem 0 0;
 }
 
+/* Coming-soon card with a small 16:9 thumbnail at 1/3 the height of the
+   index report covers (measured 698 × 392.625px at the 700px desktop wrap). */
+.card.has-thumb {
+  display: flex;
+  align-items: center;
+  gap: 1rem 1.15rem;
+}
+
+.card.has-thumb .coming-copy {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.card.has-thumb .coming-thumb {
+  flex: none;
+  width: 233px;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--navy);
+}
+
+.card.has-thumb .coming-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+@media (max-width: 520px) {
+  .card.has-thumb .coming-thumb {
+    width: 160px;
+  }
+}
+
 .featured-cover {
   width: 100%;
   aspect-ratio: 16 / 9;
