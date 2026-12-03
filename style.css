@@ -320,6 +320,44 @@ a:focus-visible {
   pointer-events: none;
 }
 
+.card.has-thumb .coming-thumb .cover-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.card.has-thumb .coming-thumb .cover-link:hover img,
+.card.has-thumb .coming-thumb .cover-link:focus-visible img {
+  filter: brightness(1.06);
+}
+
+.card.has-thumb .coming-thumb .cover-link:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.card.has-thumb .featured-label {
+  margin: 0 0 0.3rem;
+}
+
+.card.has-thumb .featured-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0 0 0.45rem;
+}
+
+.card.has-thumb .tracking-note {
+  display: block;
+  margin-left: 0;
+  margin-top: 0.25rem;
+}
+
 @media (max-width: 520px) {
   .card.has-thumb .coming-thumb {
     width: 160px;
