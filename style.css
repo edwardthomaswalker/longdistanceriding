@@ -303,6 +303,42 @@ a:focus-visible {
   object-fit: cover;
 }
 
+.featured-cover .cover-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  line-height: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.featured-cover .cover-link:hover img,
+.featured-cover .cover-link:focus-visible img {
+  filter: brightness(1.06);
+}
+
+.featured-cover .cover-link:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 3px;
+}
+
+.featured-cover.full {
+  aspect-ratio: auto;
+}
+
+.featured-cover.full .cover-link,
+.featured-cover.full img {
+  height: auto;
+  object-fit: contain;
+}
+
+.featured-body .tracking-note {
+  margin-left: 0.55rem;
+}
+
 .featured-body {
   padding: 1.5rem;
 }

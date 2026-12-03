@@ -12,7 +12,7 @@
 
   function collect() {
     items = [];
-    var buttons = document.querySelectorAll("[data-full]");
+    var buttons = document.querySelectorAll(".photo-btn[data-full]:not([data-lightbox=\"off\"])");
     for (var i = 0; i < buttons.length; i++) {
       var btn = buttons[i];
       var img = btn.querySelector("img");
