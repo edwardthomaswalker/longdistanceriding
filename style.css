@@ -82,17 +82,16 @@ a:focus-visible {
 }
 
 .brand-link {
-  color: var(--mist);
-  text-decoration: none;
+  color: var(--amber);
+  text-decoration: underline;
+  text-underline-offset: 3px;
   font-weight: 600;
   white-space: nowrap;
 }
 
 .brand-link:hover,
 .brand-link:focus-visible {
-  color: var(--amber);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: #e8c48a;
 }
 
 .brand-rest {
@@ -201,6 +200,51 @@ a:focus-visible {
   text-transform: uppercase;
   color: var(--amber);
   margin: 0 0 1.1rem;
+}
+
+
+/* Tracking banner (index, under year heading) */
+
+.tracking-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.7rem;
+  margin: -0.15rem 0 1rem;
+  padding: 0.55rem 0.9rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  background: var(--slate);
+  border: 1px solid var(--steel);
+  border-radius: 10px;
+}
+
+.tracking-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--mist);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.tracking-link:hover,
+.tracking-link:focus-visible {
+  color: var(--amber);
+}
+
+.tracking-pin {
+  flex: none;
+  width: 1.05em;
+  height: 1.05em;
+  fill: currentColor;
+}
+
+.tracking-note {
+  color: var(--steel);
+  font-size: 0.82rem;
+  font-weight: 400;
 }
 
 /* Cards */
