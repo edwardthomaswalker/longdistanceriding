@@ -606,12 +606,63 @@ figcaption,
   color: var(--mist);
 }
 
-.site-credit {
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  color: var(--steel);
-  margin: 2rem 0 0;
-  line-height: 1.5;
+/* Index hero: full page-width rider image that scrolls with the page
+   and fades into the solid #1D2B36 background over the lower ~36%. */
+body.index-page {
+  background-color: #1d2b36;
+}
+
+.index-hero {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  z-index: 0;
+  pointer-events: none;
+  line-height: 0;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 64%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 64%, transparent 100%);
+}
+
+.index-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.index-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: rgba(29, 43, 54, 0.75);
+}
+
+body.index-page .wrap {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 1.75rem;
+}
+
+/* Full-viewport-width decorative footer montage on the index only */
+.index-footer-art {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+.index-footer-art img {
+  width: 100%;
+  height: auto;
+  display: block;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 28%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 28%);
 }
 
 /* Lightbox */
