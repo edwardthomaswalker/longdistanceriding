@@ -545,3 +545,45 @@ figcaption,
   }
 }
 
+/* Pull-quote (e.g. Peter Fonda line) */
+.pull-quote {
+  font-weight: 600;
+  font-style: italic;
+  margin: 0 0 1.1em;
+  line-height: 1.5;
+}
+
+/* Short one-line-per-line stanzas */
+.stanza {
+  margin: 0 0 1.1em;
+}
+.stanza p {
+  margin: 0;
+}
+
+/* Medium/small in-page photo (e.g. a texted phone shot) */
+.photo.medium {
+  max-width: 360px;
+}
+
+/* Responsive YouTube embed */
+.youtube {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin: 0 0 1.1em;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #000;
+}
+.youtube iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.footnote a {
+  color: var(--amber);
+}
